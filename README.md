@@ -1,4 +1,5 @@
 # AI Page Studio — 生成AIを活用したSNS投稿自動化システム
+[![Windows CI](https://github.com/Nguyen-Phung/ai-page-studio/actions/workflows/ci.yml/badge.svg)](https://github.com/Nguyen-Phung/ai-page-studio/actions/workflows/ci.yml)
 
 ## 1. プロジェクト概要
 
