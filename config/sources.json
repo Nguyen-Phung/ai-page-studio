@@ -1,0 +1,397 @@
+[
+  {
+    "name": "GitHub Copilot",
+    "url": "https://docs.github.com/en/copilot/get-started/what-is-github-copilot",
+    "category": "coding"
+  },
+  {
+    "name": "GitHub Copilot how-tos",
+    "url": "https://docs.github.com/en/copilot/how-tos",
+    "category": "coding"
+  },
+  {
+    "name": "Copilot prompting",
+    "url": "https://docs.github.com/en/copilot/concepts/prompting/prompt-engineering",
+    "category": "prompt"
+  },
+  {
+    "name": "Copilot chat cookbook",
+    "url": "https://docs.github.com/en/copilot/tutorials/copilot-chat-cookbook",
+    "category": "prompt"
+  },
+  {
+    "name": "OpenAI Codex",
+    "url": "https://github.com/openai/codex",
+    "category": "coding"
+  },
+  {
+    "name": "OpenAI Academy",
+    "url": "https://academy.openai.com/",
+    "category": "work"
+  },
+  {
+    "name": "OpenAI agents guide",
+    "url": "https://platform.openai.com/docs/guides/agents",
+    "category": "coding"
+  },
+  {
+    "name": "OpenAI image generation",
+    "url": "https://platform.openai.com/docs/guides/image-generation",
+    "category": "image"
+  },
+  {
+    "name": "OpenAI images and vision",
+    "url": "https://platform.openai.com/docs/guides/images",
+    "category": "image"
+  },
+  {
+    "name": "OpenAI prompting",
+    "url": "https://platform.openai.com/docs/guides/prompt-engineering",
+    "category": "prompt"
+  },
+  {
+    "name": "Claude overview",
+    "url": "https://platform.claude.com/docs/en/intro",
+    "category": "work"
+  },
+  {
+    "name": "Claude Academy courses",
+    "url": "https://academy.claude.com/courses",
+    "category": "work"
+  },
+  {
+    "name": "Claude prompt engineering",
+    "url": "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview",
+    "category": "prompt"
+  },
+  {
+    "name": "Claude Code",
+    "url": "https://code.claude.com/docs/en/overview",
+    "category": "coding"
+  },
+  {
+    "name": "Claude Code best practices",
+    "url": "https://www.anthropic.com/engineering/claude-code-best-practices",
+    "category": "coding"
+  },
+  {
+    "name": "Anthropic news",
+    "url": "https://www.anthropic.com/news",
+    "category": "news"
+  },
+  {
+    "name": "Gemini API docs",
+    "url": "https://ai.google.dev/gemini-api/docs",
+    "category": "work"
+  },
+  {
+    "name": "Gemini prompting",
+    "url": "https://ai.google.dev/gemini-api/docs/prompting-strategies",
+    "category": "prompt"
+  },
+  {
+    "name": "Gemini function calling",
+    "url": "https://ai.google.dev/gemini-api/docs/function-calling",
+    "category": "coding"
+  },
+  {
+    "name": "Gemini image generation",
+    "url": "https://ai.google.dev/gemini-api/docs/image-generation",
+    "category": "image"
+  },
+  {
+    "name": "Gemini video generation",
+    "url": "https://ai.google.dev/gemini-api/docs/video",
+    "category": "video"
+  },
+  {
+    "name": "Gemini video understanding",
+    "url": "https://ai.google.dev/gemini-api/docs/video-understanding",
+    "category": "video"
+  },
+  {
+    "name": "Gemini speech generation",
+    "url": "https://ai.google.dev/gemini-api/docs/speech-generation",
+    "category": "video"
+  },
+  {
+    "name": "Gemini audio understanding",
+    "url": "https://ai.google.dev/gemini-api/docs/audio",
+    "category": "video"
+  },
+  {
+    "name": "Gemini document understanding",
+    "url": "https://ai.google.dev/gemini-api/docs/document-processing",
+    "category": "work"
+  },
+  {
+    "name": "Gemini API changelog",
+    "url": "https://ai.google.dev/gemini-api/docs/changelog",
+    "category": "news"
+  },
+  {
+    "name": "Microsoft Copilot learning",
+    "url": "https://learn.microsoft.com/en-us/copilot/",
+    "category": "work"
+  },
+  {
+    "name": "Microsoft 365 Copilot help",
+    "url": "https://support.microsoft.com/en-us/microsoft-365-copilot",
+    "category": "work"
+  },
+  {
+    "name": "Amazon Q Developer",
+    "url": "https://docs.aws.amazon.com/amazonq/latest/qdeveloper-ug/getting-started-q-dev.html",
+    "category": "coding"
+  },
+  {
+    "name": "Grok developer docs",
+    "url": "https://docs.x.ai/",
+    "category": "work"
+  },
+  {
+    "name": "Mistral docs",
+    "url": "https://docs.mistral.ai/",
+    "category": "work"
+  },
+  {
+    "name": "DeepSeek API docs",
+    "url": "https://api-docs.deepseek.com/",
+    "category": "coding"
+  },
+  {
+    "name": "Alibaba Model Studio",
+    "url": "https://www.alibabacloud.com/help/en/model-studio/",
+    "category": "work"
+  },
+  {
+    "name": "Cohere docs",
+    "url": "https://docs.cohere.com/docs/welcome",
+    "category": "work"
+  },
+  {
+    "name": "Cursor docs",
+    "url": "https://cursor.com/docs",
+    "category": "coding"
+  },
+  {
+    "name": "Notion AI help",
+    "url": "https://www.notion.com/help/category/notion-ai",
+    "category": "work"
+  },
+  {
+    "name": "Hugging Face agents course",
+    "url": "https://huggingface.co/learn/agents-course/unit0/introduction",
+    "category": "coding"
+  },
+  {
+    "name": "Hugging Face LLM course",
+    "url": "https://huggingface.co/learn/llm-course/chapter1/1",
+    "category": "work"
+  },
+  {
+    "name": "GitHub Copilot releases",
+    "url": "https://github.blog/changelog/label/copilot/feed/",
+    "category": "news"
+  },
+  {
+    "name": "OpenAI Sora video generation",
+    "url": "https://platform.openai.com/docs/guides/video-generation",
+    "category": "video"
+  },
+  {
+    "name": "OpenAI speech to text",
+    "url": "https://platform.openai.com/docs/guides/speech-to-text",
+    "category": "video"
+  },
+  {
+    "name": "OpenAI text to speech",
+    "url": "https://platform.openai.com/docs/guides/text-to-speech",
+    "category": "video"
+  },
+  {
+    "name": "OpenAI Realtime API",
+    "url": "https://platform.openai.com/docs/guides/realtime",
+    "category": "video"
+  },
+  {
+    "name": "OpenAI realtime conversations",
+    "url": "https://platform.openai.com/docs/guides/realtime-conversations",
+    "category": "video"
+  },
+  {
+    "name": "Gemini Live API",
+    "url": "https://ai.google.dev/gemini-api/docs/live",
+    "category": "video"
+  },
+  {
+    "name": "Gemini Live capabilities",
+    "url": "https://ai.google.dev/gemini-api/docs/live-guide",
+    "category": "video"
+  },
+  {
+    "name": "Gemini music generation",
+    "url": "https://ai.google.dev/gemini-api/docs/music-generation",
+    "category": "video"
+  },
+  {
+    "name": "Azure speech to text",
+    "url": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-to-text",
+    "category": "video"
+  },
+  {
+    "name": "Azure text to speech",
+    "url": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/text-to-speech",
+    "category": "video"
+  },
+  {
+    "name": "Azure video translation",
+    "url": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/video-translation-overview",
+    "category": "video"
+  },
+  {
+    "name": "Amazon Transcribe",
+    "url": "https://docs.aws.amazon.com/transcribe/latest/dg/what-is.html",
+    "category": "video"
+  },
+  {
+    "name": "Gemini image understanding",
+    "url": "https://ai.google.dev/gemini-api/docs/image-understanding",
+    "category": "image"
+  },
+  {
+    "name": "Claude vision",
+    "url": "https://docs.anthropic.com/en/docs/build-with-claude/vision",
+    "category": "image"
+  },
+  {
+    "name": "Azure DALL-E image generation",
+    "url": "https://learn.microsoft.com/en-us/azure/ai-services/openai/how-to/dall-e",
+    "category": "image"
+  },
+  {
+    "name": "Amazon Nova image generation",
+    "url": "https://docs.aws.amazon.com/nova/latest/userguide/image-generation.html",
+    "category": "image"
+  },
+  {
+    "name": "Amazon Titan image generator",
+    "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/titan-image-models.html",
+    "category": "image"
+  },
+  {
+    "name": "xAI image generation",
+    "url": "https://docs.x.ai/docs/guides/image-generations",
+    "category": "image"
+  },
+  {
+    "name": "Mistral vision",
+    "url": "https://docs.mistral.ai/capabilities/vision/",
+    "category": "image"
+  },
+  {
+    "name": "Claude prompting best practices",
+    "url": "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/be-clear-and-direct",
+    "category": "prompt"
+  },
+  {
+    "name": "OpenAI prompt caching",
+    "url": "https://platform.openai.com/docs/guides/prompt-caching",
+    "category": "prompt"
+  },
+  {
+    "name": "OpenAI reasoning best practices",
+    "url": "https://platform.openai.com/docs/guides/reasoning-best-practices",
+    "category": "prompt"
+  },
+  {
+    "name": "OpenAI text generation",
+    "url": "https://platform.openai.com/docs/guides/text",
+    "category": "prompt"
+  },
+  {
+    "name": "Gemini long context",
+    "url": "https://ai.google.dev/gemini-api/docs/long-context",
+    "category": "prompt"
+  },
+  {
+    "name": "Azure prompt engineering",
+    "url": "https://learn.microsoft.com/en-us/azure/ai-services/openai/concepts/prompt-engineering",
+    "category": "prompt"
+  },
+  {
+    "name": "Azure advanced prompt engineering",
+    "url": "https://learn.microsoft.com/en-us/azure/ai-services/openai/concepts/advanced-prompt-engineering",
+    "category": "prompt"
+  },
+  {
+    "name": "Mistral prompting capabilities",
+    "url": "https://docs.mistral.ai/guides/prompting_capabilities/",
+    "category": "prompt"
+  },
+  {
+    "name": "Cohere crafting effective prompts",
+    "url": "https://docs.cohere.com/docs/crafting-effective-prompts",
+    "category": "prompt"
+  },
+  {
+    "name": "Bedrock prompt engineering",
+    "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/prompt-engineering-guidelines.html",
+    "category": "prompt"
+  },
+  {
+    "name": "Microsoft 365 Copilot prompts",
+    "url": "https://support.microsoft.com/en-us/topic/learn-about-copilot-prompts-f6c3b467-f07c-4db1-ae54-ffac96184dd5",
+    "category": "prompt"
+  },
+  {
+    "name": "OpenAI news",
+    "url": "https://openai.com/news/rss.xml",
+    "category": "news"
+  },
+  {
+    "name": "Google AI blog",
+    "url": "https://blog.google/technology/ai/rss/",
+    "category": "news"
+  },
+  {
+    "name": "Google DeepMind blog",
+    "url": "https://deepmind.google/blog/rss.xml",
+    "category": "news"
+  },
+  {
+    "name": "Hugging Face blog",
+    "url": "https://huggingface.co/blog/feed.xml",
+    "category": "news"
+  },
+  {
+    "name": "AWS machine learning blog",
+    "url": "https://aws.amazon.com/blogs/machine-learning/feed/",
+    "category": "news"
+  },
+  {
+    "name": "NVIDIA generative AI blog",
+    "url": "https://blogs.nvidia.com/blog/category/generative-ai/feed/",
+    "category": "news"
+  },
+  {
+    "name": "TechCrunch AI",
+    "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+    "category": "news"
+  },
+  {
+    "name": "The Verge AI",
+    "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+    "category": "news"
+  },
+  {
+    "name": "Ars Technica AI",
+    "url": "https://arstechnica.com/ai/feed/",
+    "category": "news"
+  },
+  {
+    "name": "MIT Technology Review AI",
+    "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+    "category": "news"
+  }
+]

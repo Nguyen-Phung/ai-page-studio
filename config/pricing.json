@@ -1,0 +1,7 @@
+{
+  "_help": "Đơn giá USD cho MỘT TRIỆU token. Lấy số hiện hành tại https://ai.google.dev/gemini-api/docs/pricing rồi nhập ở Thiết lập. Để null nghĩa là chưa biết giá, và tool sẽ nói rõ thay vì đoán.",
+  "_note": "Tool không kèm sẵn giá: bảng giá của Google có thay đổi, một con số cũ nằm đây sẽ đọc như một sự thật.",
+  "gemini-2.5-flash": {"input": null, "output": null},
+  "gemini-2.5-pro": {"input": null, "output": null},
+  "gemini-2.5-flash-preview-tts": {"input": null, "output": null}
+}
